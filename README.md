@@ -4,6 +4,16 @@ Live demo: https://typeform-clone-salil.vercel.app
 
 A full-stack Typeform-style form builder for the SDE assignment. It includes a creator dashboard, editable form builder, publishing/share flow, public one-question-at-a-time form filling, and basic results views.
 
+## Demo Videos
+
+### Form Editor
+
+https://github.com/user-attachments/assets/0f152738-af30-4b0a-9ae0-f92c8c463a56
+
+### Form-Flow Preview
+
+https://github.com/user-attachments/assets/cd2778c0-3924-4e24-87cd-03c3fe97ae0e
+
 ## Tech Stack
 
 - Frontend: Next.js, TypeScript, Tailwind CSS, Framer Motion, Radix UI, Lucide React.
