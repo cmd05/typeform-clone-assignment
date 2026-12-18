@@ -8,7 +8,7 @@ A full-stack Typeform-style form builder for the SDE assignment. It includes a c
 
 ### Form Editor
 
-https://github.com/user-attachments/assets/0f152738-af30-4b0a-9ae0-f92c8c463a56
+https://github.com/user-attachments/assets/36e2dd20-fe8d-4e39-bc5f-701e651cb71d
 
 ### Form-Flow Preview
 
